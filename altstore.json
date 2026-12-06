@@ -1,0 +1,35 @@
+{
+  "name": "Pandora’s Box Mobile",
+  "subtitle": "iPhone and iPad releases",
+  "iconURL": "https://raw.githubusercontent.com/ProjectNexusHQ/Pandoras-Box-Mobile-Releases/main/icon.png",
+  "website": "https://github.com/ProjectNexusHQ/Pandoras-Box-Mobile-Releases",
+  "apps": [
+    {
+      "name": "Pandora’s Box",
+      "bundleIdentifier": "app.pandorasbox.mobile",
+      "developerName": "Project Nexus HQ",
+      "subtitle": "Browse and play your media",
+      "localizedDescription": "Browse catalogues, search your library, and play media from your own sources. The touch layout adapts to iPhone, iPad, and iPhone Duo.",
+      "iconURL": "https://raw.githubusercontent.com/ProjectNexusHQ/Pandoras-Box-Mobile-Releases/main/icon.png",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.0.1",
+          "buildVersion": "160",
+          "date": "2026-12-06T20:17:24+11:00",
+          "localizedDescription": "First Pandora’s Box release for iPhone, iPad, and iPhone Duo. Includes local profiles, catalogue browsing, and playback from your own sources.",
+          "downloadURL": "https://github.com/ProjectNexusHQ/Pandoras-Box-Mobile-Releases/releases/download/v1.0.1/Pandoras-Box-1.0.1.ipa",
+          "size": 104884949,
+          "sha256": "66cb3e74fa083ef523e0daaf47446b22a61027ba5d9aabc281c80e7015c6b5c6",
+          "minOSVersion": "16.1"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "Pandora’s Box connects to media servers on your local network."
+        }
+      }
+    }
+  ]
+}
