@@ -14,6 +14,16 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "1.0.4",
+          "buildVersion": "163",
+          "date": "2026-12-06T21:52:46+11:00",
+          "localizedDescription": "Sort, reorder and hide Live TV groups and channels. Search the guide by date, browse live sports, preview channels and record while watching.",
+          "downloadURL": "https://github.com/ProjectNexusHQ/Pandoras-Box-Mobile-Releases/releases/download/v1.0.4/Pandoras-Box-1.0.4.ipa",
+          "size": 105769037,
+          "sha256": "5c0a4615e565a3b342002d2e0c1d17f88cfde474617ac5b18429019354f30506",
+          "minOSVersion": "16.1"
+        },
+        {
           "version": "1.0.3",
           "buildVersion": "162",
           "date": "2026-12-06T21:17:43+11:00",
