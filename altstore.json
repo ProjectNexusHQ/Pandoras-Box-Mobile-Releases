@@ -14,6 +14,16 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "1.0.2",
+          "buildVersion": "161",
+          "date": "2026-12-06T20:46:18+11:00",
+          "localizedDescription": "Sign in with your Pandora’s Box TV account. Includes the TV build’s built-in TMDB configuration.",
+          "downloadURL": "https://github.com/ProjectNexusHQ/Pandoras-Box-Mobile-Releases/releases/download/v1.0.2/Pandoras-Box-1.0.2.ipa",
+          "size": 104879771,
+          "sha256": "b6b91f7a012672686a281ec5ee4fd3d865e88e7bf94d62efcef702b4b619623f",
+          "minOSVersion": "16.1"
+        },
+        {
           "version": "1.0.1",
           "buildVersion": "160",
           "date": "2026-12-06T20:17:24+11:00",
