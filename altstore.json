@@ -14,6 +14,16 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "1.0.5",
+          "buildVersion": "164",
+          "date": "2026-12-06T22:24:31+11:00",
+          "localizedDescription": "Find Sort order and Live TV settings beneath channel search on the Duo. The app’s Settings now has a Live TV page.",
+          "downloadURL": "https://github.com/ProjectNexusHQ/Pandoras-Box-Mobile-Releases/releases/download/v1.0.5/Pandoras-Box-1.0.5.ipa",
+          "size": 105789056,
+          "sha256": "314fb3c34ceec4d98caf066e187bca6b7677356c82c1951a8d77eba0c9d38c99",
+          "minOSVersion": "16.1"
+        },
+        {
           "version": "1.0.4",
           "buildVersion": "163",
           "date": "2026-12-06T21:52:46+11:00",
