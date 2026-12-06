@@ -14,6 +14,16 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "1.0.7",
+          "buildVersion": "166",
+          "date": "2026-12-06T23:16:10+11:00",
+          "localizedDescription": "Collections now use static artwork by default. Enable GIFs in Collections settings.",
+          "downloadURL": "https://github.com/ProjectNexusHQ/Pandoras-Box-Mobile-Releases/releases/download/v1.0.7/Pandoras-Box-1.0.7.ipa",
+          "size": 105801860,
+          "sha256": "822effb8b896e639be78d75e9c70b0b7fe2d6e2774f9e52159805172378fb4c2",
+          "minOSVersion": "16.1"
+        },
+        {
           "version": "1.0.6",
           "buildVersion": "165",
           "date": "2026-12-06T22:49:01+11:00",
